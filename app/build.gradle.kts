@@ -1,7 +1,7 @@
 plugins {
     id("com.android.application")
     id("androidx.baselineprofile")
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("plugin.serialization") version "2.5.0"
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
@@ -154,7 +154,7 @@ dependencies {
     implementation("androidx.navigation3:navigation3-runtime:${nav3Version}")
     implementation("androidx.navigation3:navigation3-ui:${nav3Version}")
 
-    val composeBom = platform("androidx.compose:compose-bom:2026.11.01")
+    val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
     implementation(composeBom)
     androidTestImplementation(composeBom)
     implementation("androidx.compose.ui:ui-graphics")
