@@ -1,7 +1,7 @@
 plugins {
     id("com.android.application")
     id("androidx.baselineprofile")
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("plugin.serialization") version "2.5.0"
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
@@ -148,13 +148,13 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     implementation("com.google.android.material:material:1.14.0")
     implementation("fastutil:fastutil:5.0.9")
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
 
     val nav3Version = "1.2.2"
     implementation("androidx.navigation3:navigation3-runtime:${nav3Version}")
     implementation("androidx.navigation3:navigation3-ui:${nav3Version}")
 
-    val composeBom = platform("androidx.compose:compose-bom:2026.11.01")
+    val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
     implementation(composeBom)
     androidTestImplementation(composeBom)
     implementation("androidx.compose.ui:ui-graphics")
@@ -167,13 +167,13 @@ dependencies {
     implementation("androidx.compose.foundation:foundation")
     debugImplementation("androidx.compose.ui:ui-tooling")
     implementation("androidx.compose.ui:ui")
-    implementation("androidx.activity:activity-compose:1.13.0")
+    implementation("androidx.activity:activity-compose:1.13.1")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.1")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.11.1")
     implementation("androidx.lifecycle:lifecycle-viewmodel-navigation3:2.11.1")
     androidTestImplementation("androidx.test.ext:junit:1.3.0")
     androidTestImplementation("androidx.test.uiautomator:uiautomator:2.4.1")
-    implementation("androidx.fragment:fragment-compose:1.9.1")
+    implementation("androidx.fragment:fragment-compose:1.9.2")
     implementation("androidx.compose.material:material-navigation")
     implementation("androidx.compose.material:material-icons-core")
 }
