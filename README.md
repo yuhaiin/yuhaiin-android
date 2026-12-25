@@ -112,4 +112,4 @@ The home connection card shows selected TCP/UDP node names, reachability and lat
 
 Traffic summaries show upload/download for this VPN session, active/opened/failed connection counts and persisted lifetime totals. Disconnecting preserves the last session summary on the device. These values measure traffic accounted by the Go core, including proxy traffic outside Android TUN routes, rather than Android system-wide data usage.
 
-These features require the matching Go core changes in `cmd/android` and `pkg/storage/sqlite`. For a local build with the adjacent `yuhaiin` checkout, run `bash scripts/build-core.sh` before Gradle so the library contains the new backup/status JNI methods. Upstream Android CI needs a core library built from that core revision.
+These features require the matching Go core changes in `cmd/android` and `pkg/db/sqlite`. For a local build with the adjacent `yuhaiin` checkout, run `bash scripts/build-core.sh` before Gradle so the library contains the new backup/status JNI methods. Upstream Android CI needs a core library built from that core revision.
